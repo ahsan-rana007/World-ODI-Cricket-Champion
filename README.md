@@ -1,5 +1,7 @@
 # World ODI Cricket Champion
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/World-ODI-Cricket-Champion/)**
+
 A full-featured 3D cricket game built in Unity, covering batting, bowling and fielding with scorecards, achievements and multiple match formats. It includes World Cup/league fixtures, an arcade super-over mode, and multiplayer-related systems alongside the single-player game.
 
 ## Gameplay / Features
